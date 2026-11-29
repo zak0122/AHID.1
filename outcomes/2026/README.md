@@ -29,3 +29,4 @@ Daily immutable run archive. Reports are grouped by month/day.
 - 2026-11-26: [report_run-354.md](11/26/report_run-354.md) · [metadata](11/26/metadata_run-354.json)
 - 2026-11-27: [report_run-355.md](11/27/report_run-355.md) · [metadata](11/27/metadata_run-355.json)
 - 2026-11-28: [report_run-356.md](11/28/report_run-356.md) · [metadata](11/28/metadata_run-356.json)
+- 2026-11-29: [report_run-357.md](11/29/report_run-357.md) · [metadata](11/29/metadata_run-357.json)
