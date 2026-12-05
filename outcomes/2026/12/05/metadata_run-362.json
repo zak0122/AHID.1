@@ -1,0 +1,464 @@
+{
+  "run_date": "2026-12-05",
+  "saved_at_utc": "2026-12-05T12:14:50.849214+00:00",
+  "git_sha": "2870766be6f96f044571e3695277afb71fb8dc66",
+  "workflow": "AHID SRMA Topic Discovery",
+  "workflow_run_id": "47518353625",
+  "workflow_run_number": "362",
+  "report_file": "report_run-362.md",
+  "report_sha256": "819fbd2269a9726885fb00700f1aafd02aa6dfb1f50a08969ac9a21283f5cb96",
+  "archived_screening_files": [
+    {
+      "file": "screening/apache-enhancing_observational.csv",
+      "sha256": "40ca840ed2cbbbb8bc7c5aad1d5d253ff51781a73b869804f4a69c433ab2c56f",
+      "bytes": 35875
+    },
+    {
+      "file": "screening/apache-enhancing_observational_compatibility.csv",
+      "sha256": "ea586271bda3be143518055b7dbb55df5d5068a4113edd3ecd78a7ca50ffb877",
+      "bytes": 34235
+    },
+    {
+      "file": "screening/apache-enhancing_rct.csv",
+      "sha256": "826e9e800a562d325f8a7f0e677869403c783ea3bb88d8d6c694948e3f62caf3",
+      "bytes": 19001
+    },
+    {
+      "file": "screening/apache-enhancing_rct_compatibility.csv",
+      "sha256": "90d822f92286f4bb83883954db2abea75dc4205f0d2db4d2b0d3c80f3835f5bc",
+      "bytes": 18149
+    },
+    {
+      "file": "screening/apache-enhancing_reviews.csv",
+      "sha256": "9a9ba85d1c2cd6fe457966c838de978b915354afd4828bc0ec8bbf3db2e4a3c0",
+      "bytes": 1629
+    },
+    {
+      "file": "screening/attitudes-lifestyles_observational.csv",
+      "sha256": "2ae5b7556711db6245a5797031529d6dfef9f6ae8fc6fd2e142d1dc50ad69564",
+      "bytes": 38401
+    },
+    {
+      "file": "screening/attitudes-lifestyles_observational_compatibility.csv",
+      "sha256": "ce4e3ae254ec431503b5bf116a6a50c2a3ebdcb07a18531417430c1695b0e0d1",
+      "bytes": 36152
+    },
+    {
+      "file": "screening/attitudes-lifestyles_rct.csv",
+      "sha256": "4d6108611564be25c176e11ac0700feb2652782e3fe9753c29ebcc04b1062d02",
+      "bytes": 34826
+    },
+    {
+      "file": "screening/attitudes-lifestyles_rct_compatibility.csv",
+      "sha256": "ff2b88e604f4d2e3a969dd864dff69f20a6c473898b791e67b39a46587ea3c83",
+      "bytes": 32972
+    },
+    {
+      "file": "screening/attitudes-lifestyles_reviews.csv",
+      "sha256": "41bd2078c196cb3632c598729f50cecf35a01e5fffcdd36fdcf1a4ce83cf092b",
+      "bytes": 2201
+    },
+    {
+      "file": "screening/boarding-schools_observational.csv",
+      "sha256": "ae68d9c43c15b37ef5c086c77a9a596322436205d60be5ec5ebad43ba5ee3dc3",
+      "bytes": 41188
+    },
+    {
+      "file": "screening/boarding-schools_observational_compatibility.csv",
+      "sha256": "95d2b65d04fb47467d21e97440e8aff736c604b3068dc104ce96d82f2e1620b4",
+      "bytes": 38645
+    },
+    {
+      "file": "screening/boarding-schools_rct.csv",
+      "sha256": "d21de34ad29bf7abb8ab939952b9b2e77a9fb0e5ba160f82262ddcf12df66ab9",
+      "bytes": 38414
+    },
+    {
+      "file": "screening/boarding-schools_rct_compatibility.csv",
+      "sha256": "9ab8e90e40dbc0ed46519c5b9b3c69eed79123198dfce6c81c7ed141c391f1b5",
+      "bytes": 36314
+    },
+    {
+      "file": "screening/boarding-schools_reviews.csv",
+      "sha256": "10c53e6e7ea6cf9ba48d0a75bb6b1a3f9fb272ca94b5550bd2cb633bbddbbf5d",
+      "bytes": 1012
+    },
+    {
+      "file": "screening/computed-tomography_observational.csv",
+      "sha256": "95f2ce0f83945eaf365e360c2b11e2ce043ec3d1ead2c17d8591bed45471874e",
+      "bytes": 27595
+    },
+    {
+      "file": "screening/computed-tomography_observational_compatibility.csv",
+      "sha256": "dcf0ec9e0f88db900958d53c4487e86529a3b2af69fcbce2abf19aa52944e210",
+      "bytes": 26090
+    },
+    {
+      "file": "screening/computed-tomography_rct.csv",
+      "sha256": "d546314f91fa5f08eae34c0c2f8d0b2f5c7cbb4ba53a79e1bc0a4a1cd6d1440d",
+      "bytes": 49761
+    },
+    {
+      "file": "screening/computed-tomography_rct_compatibility.csv",
+      "sha256": "41da4ff7338ca9857bf591831c667a80a238897a59dbbc7ecf72fc2c0300ffbd",
+      "bytes": 47371
+    },
+    {
+      "file": "screening/computed-tomography_reviews.csv",
+      "sha256": "aee37597bc265ae67b588f966ca74d5e5aec11bf6ef42e354765c3f419522c85",
+      "bytes": 2149
+    },
+    {
+      "file": "screening/confounding-inferior_observational.csv",
+      "sha256": "f4a9117293e82de2161c5de51ec931081940073971bfd4b42ad78805a1fb8aac",
+      "bytes": 18553
+    },
+    {
+      "file": "screening/confounding-inferior_observational_compatibility.csv",
+      "sha256": "f7f0c03a5e780b841b22c20b1f6ce723ce9c99ad820b7cd6fb9f70e3397a431e",
+      "bytes": 17644
+    },
+    {
+      "file": "screening/confounding-inferior_rct.csv",
+      "sha256": "990f5f38e82d18ab3182f69cc64f8423c0ba17a95b1bd9f4108153d64f56c0ca",
+      "bytes": 17593
+    },
+    {
+      "file": "screening/confounding-inferior_rct_compatibility.csv",
+      "sha256": "089b4083e8fe317f1672aa0bf43547b6c52004b733fa88daee040ca8dbd8df8c",
+      "bytes": 16867
+    },
+    {
+      "file": "screening/confounding-inferior_reviews.csv",
+      "sha256": "75c95f48644cd32ae4972b279e77110a776c6a0fe391891a9506bc1457d198d0",
+      "bytes": 2358
+    },
+    {
+      "file": "screening/confounding-intergroup_observational.csv",
+      "sha256": "81ca82cb9023d130f80d797f9a21a9a10cbe6eaf5fb017d8756121058904bb5c",
+      "bytes": 27376
+    },
+    {
+      "file": "screening/confounding-intergroup_observational_compatibility.csv",
+      "sha256": "8b924b5ae095c2aa151f2de97d89f69538a1c3cc369cf4d08023c5e29573d0a9",
+      "bytes": 26054
+    },
+    {
+      "file": "screening/confounding-intergroup_rct.csv",
+      "sha256": "b6d1deb90814e5a24b86f297b1ebfec4c1eecb42f7a2ae99bec10b1663cb07d4",
+      "bytes": 30730
+    },
+    {
+      "file": "screening/confounding-intergroup_rct_compatibility.csv",
+      "sha256": "8ae3753a5718647582c02f79fe5fdbce91ee1eb5a904d88046dea98a7ac0dad9",
+      "bytes": 28940
+    },
+    {
+      "file": "screening/confounding-intergroup_reviews.csv",
+      "sha256": "8b62f7873d229e2a7322cf2319dd97dd3820cf67e30d331bce1c69cd57218012",
+      "bytes": 2237
+    },
+    {
+      "file": "screening/consecutive-seasons_observational.csv",
+      "sha256": "63b7af9e61c0c882ce1187178d36f3f992612fab999b656dca5a1d7509dae0a7",
+      "bytes": 23472
+    },
+    {
+      "file": "screening/consecutive-seasons_observational_compatibility.csv",
+      "sha256": "56d2114ad4044ac276247277d891638e2827825d5afe5759c072bd9bff9e6332",
+      "bytes": 22215
+    },
+    {
+      "file": "screening/consecutive-seasons_rct.csv",
+      "sha256": "255a267915f7a90d9fdfb0fe7075067cf7591b41b941df5732f7f64e4a9ee832",
+      "bytes": 26276
+    },
+    {
+      "file": "screening/consecutive-seasons_rct_compatibility.csv",
+      "sha256": "64e0d5a5467870021df57216d4a2dfb4a10f16ec0f7ebd473c5928af2aeaf726",
+      "bytes": 25182
+    },
+    {
+      "file": "screening/consecutive-seasons_reviews.csv",
+      "sha256": "af299944d83a1bfb87dad3c847260c687cd1303bed2e7b44c1055b3f3c8c9f0c",
+      "bytes": 2471
+    },
+    {
+      "file": "screening/design-rationale_observational.csv",
+      "sha256": "9592193222a70d2e77a42abe0a4e8a6bb9288cce5f8447da7f184018f2aac759",
+      "bytes": 51893
+    },
+    {
+      "file": "screening/design-rationale_observational_compatibility.csv",
+      "sha256": "c98279b4b37b718c94be316e1cb2a337757d8636e0d0c9bef30f3f77a559111b",
+      "bytes": 49635
+    },
+    {
+      "file": "screening/design-rationale_rct.csv",
+      "sha256": "c3af6d7526b5b21eca412b2193c8c57b4878d5e859efb61969344bfc958af760",
+      "bytes": 45534
+    },
+    {
+      "file": "screening/design-rationale_rct_compatibility.csv",
+      "sha256": "ae92c038597f7c230de8f6f2bcda96818bbf7f45726e5d764a5c1607bb1a758d",
+      "bytes": 43106
+    },
+    {
+      "file": "screening/design-rationale_reviews.csv",
+      "sha256": "86f1c9d60a59589dd67620ee35e853e7edc25a0b419351cb770b15589fc6ccab",
+      "bytes": 2251
+    },
+    {
+      "file": "screening/dispersion-compensated-localisation_observational.csv",
+      "sha256": "35fd6133e751bcc65060aaf6cc4a24e66c45231321b0e79f72db430913c6627f",
+      "bytes": 2673
+    },
+    {
+      "file": "screening/dispersion-compensated-localisation_observational_compatibility.csv",
+      "sha256": "162aac6dd361ff489e8480473a931868c90344e629fec32c3f78a4c7bf01e5d7",
+      "bytes": 2748
+    },
+    {
+      "file": "screening/dispersion-compensated-localisation_rct.csv",
+      "sha256": "f118806a9930f2135936e0c416428ba9b59cddaed4355e0405cd5b887257b470",
+      "bytes": 86
+    },
+    {
+      "file": "screening/dispersion-compensated-localisation_rct_compatibility.csv",
+      "sha256": "4ec3ae36b20aadd9b31769d77d50c127b4c64f55b4909da28cc518f2f7643cb9",
+      "bytes": 305
+    },
+    {
+      "file": "screening/dispersion-compensated-localisation_reviews.csv",
+      "sha256": "f118806a9930f2135936e0c416428ba9b59cddaed4355e0405cd5b887257b470",
+      "bytes": 86
+    },
+    {
+      "file": "screening/duodenal-epithelial_observational.csv",
+      "sha256": "d935b134c2868e1039403ffe2b1f09d7d73b03b807f16999cff2908c6a5cb99c",
+      "bytes": 23400
+    },
+    {
+      "file": "screening/duodenal-epithelial_observational_compatibility.csv",
+      "sha256": "d7ec965e4cb84057206fe32f5498f32e4393a0d6b30cc99176833f0c36f07c8e",
+      "bytes": 22203
+    },
+    {
+      "file": "screening/duodenal-epithelial_rct.csv",
+      "sha256": "c6bacb04b4f0a32b7fade4044325fc7f830bb94fe9e8d045a18b76b2c979bddd",
+      "bytes": 35065
+    },
+    {
+      "file": "screening/duodenal-epithelial_rct_compatibility.csv",
+      "sha256": "ff61bf5d1910dd2db990de144cb068d0fcaa1841dcfd29219014f9eeab9c5ff5",
+      "bytes": 33173
+    },
+    {
+      "file": "screening/duodenal-epithelial_reviews.csv",
+      "sha256": "a9a40a5411f4c4238b3793a5a02b786797cdb85b9e10e20b606521cfb9178a70",
+      "bytes": 2448
+    },
+    {
+      "file": "screening/duodenal-non-ampullary_observational.csv",
+      "sha256": "31fbae937f0b919ccfcc1a6d156165bf7c394b72b7d020ed79af67c558e729df",
+      "bytes": 6965
+    },
+    {
+      "file": "screening/duodenal-non-ampullary_observational_compatibility.csv",
+      "sha256": "de53cc6872b30eb580c88bd5037d649921e417cf8df16602ee6f5eb2438d51d8",
+      "bytes": 6651
+    },
+    {
+      "file": "screening/duodenal-non-ampullary_rct.csv",
+      "sha256": "ec0aa1d82b25a0d50fba2d032401e5d462ca28e16ee10fecb196b2cced113488",
+      "bytes": 1960
+    },
+    {
+      "file": "screening/duodenal-non-ampullary_rct_compatibility.csv",
+      "sha256": "ad7b94204ba92836cdf9509cac37d8fddeddbc8b6d9b2bd78a471ee2ce730d84",
+      "bytes": 2057
+    },
+    {
+      "file": "screening/duodenal-non-ampullary_reviews.csv",
+      "sha256": "7bed3de2657996147d1d3854e67fb2932d1fe4c4639e672c67dec02c3cf94b42",
+      "bytes": 2292
+    },
+    {
+      "file": "screening/general-internal_observational.csv",
+      "sha256": "3427411a1a2ac42db9a848067bb15b350c37ca9318b837d73efa174a8a35c261",
+      "bytes": 42730
+    },
+    {
+      "file": "screening/general-internal_observational_compatibility.csv",
+      "sha256": "228ea464b27913d59cd0ca1c730685bbc7643f44c8fb19c621f26d138ec73c70",
+      "bytes": 40380
+    },
+    {
+      "file": "screening/general-internal_rct.csv",
+      "sha256": "d26d17384fe66e7c7c965886b19275a373f7e8db895511a2acfbc536929f701a",
+      "bytes": 41803
+    },
+    {
+      "file": "screening/general-internal_rct_compatibility.csv",
+      "sha256": "6136708353895e95efd1b26af8f7f8f6ea67837f31c047c59a52e04ebc27195d",
+      "bytes": 39622
+    },
+    {
+      "file": "screening/general-internal_reviews.csv",
+      "sha256": "f058a7e4dd8df8c0438fc136ca28d880a227d73654868345936b6b7160a90a93",
+      "bytes": 2210
+    },
+    {
+      "file": "screening/inferior-mesenteric_observational.csv",
+      "sha256": "1a88c59625f9ee2b1e99198b626f2e9ce922f25b9f9ace1c94b4e2e309e7ebc4",
+      "bytes": 6230
+    },
+    {
+      "file": "screening/inferior-mesenteric_observational_compatibility.csv",
+      "sha256": "acaf8caca8f6764b34148e5cbad255b7a0796f03860014b87fc88866245a82d1",
+      "bytes": 6080
+    },
+    {
+      "file": "screening/inferior-mesenteric_rct.csv",
+      "sha256": "b25cd578d1f2036be218a853f8974fdb9263f6f13f66048f737ad3a95ae8f727",
+      "bytes": 24688
+    },
+    {
+      "file": "screening/inferior-mesenteric_rct_compatibility.csv",
+      "sha256": "6c38ea47473fdfdf60a16786a2223c2f221916f55f008962c05903e0a73ccc45",
+      "bytes": 23520
+    },
+    {
+      "file": "screening/inferior-mesenteric_reviews.csv",
+      "sha256": "c94d376af37da50decb95591487957ba9e3d135a16e6f84fcd57ba9150d8a6dd",
+      "bytes": 2548
+    },
+    {
+      "file": "screening/interaction-patient-staff_observational.csv",
+      "sha256": "7983f197c39c73d6a02e55708d8bde36e0b2cba7669b059fd1444c23eace6b08",
+      "bytes": 16852
+    },
+    {
+      "file": "screening/interaction-patient-staff_observational_compatibility.csv",
+      "sha256": "c2265f244f9cd11a5a23427a8cfc8561f18fe262709a8e4820ca1ea9c27901c5",
+      "bytes": 15836
+    },
+    {
+      "file": "screening/interaction-patient-staff_rct.csv",
+      "sha256": "f118806a9930f2135936e0c416428ba9b59cddaed4355e0405cd5b887257b470",
+      "bytes": 86
+    },
+    {
+      "file": "screening/interaction-patient-staff_rct_compatibility.csv",
+      "sha256": "4ec3ae36b20aadd9b31769d77d50c127b4c64f55b4909da28cc518f2f7643cb9",
+      "bytes": 305
+    },
+    {
+      "file": "screening/interaction-patient-staff_reviews.csv",
+      "sha256": "6bfaf15a02850366ea3b7370411f5f67ebc8b0b9761ee5eb1d587d4a2af217c1",
+      "bytes": 355
+    },
+    {
+      "file": "screening/lifestyles-natsal_observational.csv",
+      "sha256": "394491f5fbf1f76935ac4207ab28f35579f716a6168d0e30545f9aaa60e85d98",
+      "bytes": 46614
+    },
+    {
+      "file": "screening/lifestyles-natsal_observational_compatibility.csv",
+      "sha256": "6d8fe5be353119e5126cfa95555868f91d3e98c11ccaef0804d24fa08ee22417",
+      "bytes": 46248
+    },
+    {
+      "file": "screening/lifestyles-natsal_rct.csv",
+      "sha256": "f118806a9930f2135936e0c416428ba9b59cddaed4355e0405cd5b887257b470",
+      "bytes": 86
+    },
+    {
+      "file": "screening/lifestyles-natsal_rct_compatibility.csv",
+      "sha256": "4ec3ae36b20aadd9b31769d77d50c127b4c64f55b4909da28cc518f2f7643cb9",
+      "bytes": 305
+    },
+    {
+      "file": "screening/lifestyles-natsal_reviews.csv",
+      "sha256": "f118806a9930f2135936e0c416428ba9b59cddaed4355e0405cd5b887257b470",
+      "bytes": 86
+    },
+    {
+      "file": "screening/ligation-mesenteric_observational.csv",
+      "sha256": "2a214ef823477babd5c42c4987ae203f4ceee7e1ab628c78b27ad0d1375439cd",
+      "bytes": 3830
+    },
+    {
+      "file": "screening/ligation-mesenteric_observational_compatibility.csv",
+      "sha256": "54b777b48fa42e6e2b976a7d716cf770886d993623946acbbb4ca38aa378fafb",
+      "bytes": 3782
+    },
+    {
+      "file": "screening/ligation-mesenteric_rct.csv",
+      "sha256": "ea0ecf8ccba59bf194c2847fd58f218c06fc62ab79679e742b26950a79d411b1",
+      "bytes": 9920
+    },
+    {
+      "file": "screening/ligation-mesenteric_rct_compatibility.csv",
+      "sha256": "66bb2d937cd71e49698e02a46bbc5c0b6fc965bb0dce838adb5174c199dad65a",
+      "bytes": 9458
+    },
+    {
+      "file": "screening/ligation-mesenteric_reviews.csv",
+      "sha256": "2192650509434330acaaaeb3aa60992647ddbbc1517f0de1aec904df79b76f9a",
+      "bytes": 2601
+    },
+    {
+      "file": "screening/membrane-oxygenation_observational.csv",
+      "sha256": "bd13a9a51340deb98d6b7731e594a3dea0d3def944578a9cad6e9184f05470d3",
+      "bytes": 28333
+    },
+    {
+      "file": "screening/membrane-oxygenation_observational_compatibility.csv",
+      "sha256": "6d852738c3765ed0ff633c869bb480cd6fa658165360ffdde7488ee5918ba689",
+      "bytes": 26847
+    },
+    {
+      "file": "screening/membrane-oxygenation_rct.csv",
+      "sha256": "2ab9a4fc275f0fd1aebf65e6af93ff034fef924008a3e8af38dbed9f58285051",
+      "bytes": 33488
+    },
+    {
+      "file": "screening/membrane-oxygenation_rct_compatibility.csv",
+      "sha256": "9d53414058353eaacc4e212a78d6f601492f8a5baa1caa7f04b85e858d7c2e5d",
+      "bytes": 31697
+    },
+    {
+      "file": "screening/membrane-oxygenation_reviews.csv",
+      "sha256": "bc5aadbbe6a21687fd772d7fb3118dba6056dc51c6a050b7a3fa555e0a8550a9",
+      "bytes": 2242
+    },
+    {
+      "file": "screening/sexually-transmitted_observational.csv",
+      "sha256": "559d03180674bba03c8168e98441d7c32a4cf3944f54a77b47c97d02294784eb",
+      "bytes": 35668
+    },
+    {
+      "file": "screening/sexually-transmitted_observational_compatibility.csv",
+      "sha256": "aea316da691ed2a5a5b7132ba7ab174f9ac9bdeee365417287135cc331f90c32",
+      "bytes": 33445
+    },
+    {
+      "file": "screening/sexually-transmitted_rct.csv",
+      "sha256": "e59fc2b5892dcc07e124a122f3424b167eaed80422663708de7b1555a9bef63d",
+      "bytes": 47789
+    },
+    {
+      "file": "screening/sexually-transmitted_rct_compatibility.csv",
+      "sha256": "7cfd292a768e603d358739c3bb4cbbf7cb58c6809c5a198a18c811aa967e5a91",
+      "bytes": 45668
+    },
+    {
+      "file": "screening/sexually-transmitted_reviews.csv",
+      "sha256": "c5257faf0a58061320c44fb008297bdf111677d38afdc9a91f9729fef4b5fbb2",
+      "bytes": 2321
+    }
+  ],
+  "archive_schema_version": 1,
+  "note": "PubMed retrieval and heuristic triage are not full-text eligibility decisions."
+}
