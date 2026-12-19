@@ -1,0 +1,13 @@
+{
+  "run_date": "2026-12-19",
+  "saved_at_utc": "2026-12-19T09:24:13.240354+00:00",
+  "git_sha": "28f138a6de5da05acc0589fa0d107df15fe75d85",
+  "workflow": "AHID SRMA Topic Discovery",
+  "workflow_run_id": "50470339172",
+  "workflow_run_number": "376",
+  "report_file": "report_run-376.md",
+  "report_sha256": "2a1831e40ac0dc99b3af24e2869d28520c31896ff930613c4359c3ec8c7d648e",
+  "archived_screening_files": [],
+  "archive_schema_version": 1,
+  "note": "PubMed retrieval and heuristic triage are not full-text eligibility decisions."
+}
