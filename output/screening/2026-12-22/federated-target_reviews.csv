@@ -1,0 +1,4 @@
+﻿pmid,doi,title,design,sample_size_signal,link,abstract,triage_label,triage_reason
+42959358,10.3389/fmedt.2026.1917332,A systematic review of non-contact medical IoT systems for physiological biomarker monitoring.,,,https://pubmed.ncbi.nlm.nih.gov/42959358/,,exclude_from_primary_pool,Secondary review; retain for overlap/background review
+34257091,10.1136/bmjopen-2020-044715,"Effectiveness of spatially targeted interventions for control of HIV, tuberculosis, leprosy and malaria: a systematic review.",,,https://pubmed.ncbi.nlm.nih.gov/34257091/,,exclude_from_primary_pool,Secondary review; retain for overlap/background review
+41782594,10.1055/s-0045-1813260,Utility of Artificial Intelligence in Stereotactic Radiosurgery for Vestibular Schwannomas: A Systematic Review.,,,https://pubmed.ncbi.nlm.nih.gov/41782594/,,exclude_from_primary_pool,Secondary review; retain for overlap/background review
