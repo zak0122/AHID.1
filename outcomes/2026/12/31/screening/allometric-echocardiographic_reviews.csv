@@ -1,0 +1,3 @@
+﻿pmid,doi,title,design,sample_size_signal,link,abstract,triage_label,triage_reason
+31859132,10.1016/j.echo.2019.10.006,Meta-Analysis of Optimal Allometric Exponent for Indexing of Echocardiographic Left Ventricular Mass.,,,https://pubmed.ncbi.nlm.nih.gov/31859132/,,exclude_from_primary_pool,Secondary review; retain for overlap/background review
+37495102,10.1016/j.repc.2023.04.014,The impact of echocardiographic indexation to evaluate cardiac reverse remodeling throughout pregnancy and postpartum.,,,https://pubmed.ncbi.nlm.nih.gov/37495102/,,unclear_human_screen,Potential primary-study citation; apply topic-specific PICO/PECO criteria during human title/abstract screening
